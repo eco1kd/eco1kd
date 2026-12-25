@@ -14,7 +14,7 @@
 
 ### languages
 
-![eco1kd](https://github-readme-stats.vercel.app/api/top-langs/?username=eco1kd&layout=compact&theme=vision-friendly-dark)
+![eco1kd](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=eco1kd&layout=compact&theme=tokyonight)
 
 <br><br>
 
@@ -22,7 +22,7 @@
 
 ### my social networks
 
-[![Telegram](https://img.shields.io/badge/@eco3kd-181717?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/eco3kd)
+[![Telegram](https://img.shields.io/badge/@eco1kd-181717?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/eco3kd)
 [![Discord](https://img.shields.io/badge/Discord-181717?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1410030335844155423)
 
 </div>
